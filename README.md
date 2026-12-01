@@ -27,6 +27,7 @@ Design	Custom theme, consistent colour palette, 1920 x 1080 grid layout
 
 **Dashboard Pages**
 #	Page	What it shows
+
 1	Yearly Sales and Growth	Total sales vs last year's sales, year-over-year growth %
 2	Sales by Category	Waterfall chart of each category's contribution to sales
 3	Sales Matrix	Total sales broken down in a matrix
@@ -38,6 +39,7 @@ Design	Custom theme, consistent colour palette, 1920 x 1080 grid layout
 9	Finance Analysis Page	Total sales by product, profit by segment
 
 **Key Features**
+
 Bookmarks: one click switches the same chart between Year, Quarter and Month.
 Drill-through: right-click a region on Profit by Region to open the West region detail page.
 Slicers: filter the Finance Dashboard by year and country.
@@ -46,6 +48,7 @@ Key DAX Measures
 
 
 **DAX**
+
 Total Sales = SUM ( Orders[Sales] )
 
 Last Year Sales =
@@ -62,9 +65,14 @@ Total COGS   = SUM ( financials[COGS] )
 Sample_-_ Superstore sales (Orders) and finance (financials) datasets used for learning and portfolio purposes. 
 
 **How to Open**
+
 Install Power BI Desktop (free, Windows).
 Download Powerbi_Dashboard.pbix from this repository.
 Open it in Power BI Desktop. If asked, click Refresh or point the data source to the files in the data/ folder.
+
+
+
+
 
 
 
